@@ -1,0 +1,386 @@
+[
+  {
+    "name": "Dinesh Koli",
+    "grade": "B2",
+    "region": "F&R ADM",
+    "skills": [
+      "Day - On Call INC",
+      "General INC/SC/Ptask",
+      "INC-Morning",
+      "INC-Second: UK Support",
+      "Night - On Call"
+    ],
+    "active": true
+  },
+  {
+    "name": "Sourav Pujari",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "General INC/SC/Ptask",
+      "INC-General",
+      "US-Morning",
+      "US-Night"
+    ],
+    "active": true
+  },
+  {
+    "name": "Tejas Bandawane",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "Day - On Call INC",
+      "General INC/SC/Ptask",
+      "INC-General",
+      "INC-Morning",
+      "INC-Night",
+      "INC-Second"
+    ],
+    "active": true
+  },
+  {
+    "name": "Pranav Pekam",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "General INC/SC/Ptask",
+      "INC-General",
+      "INC-Morning",
+      "INC-Night",
+      "US-Night"
+    ],
+    "active": true
+  },
+  {
+    "name": "Akash Vanade",
+    "grade": "A5",
+    "region": "F&R ADM",
+    "skills": [
+      "General INC/SC/Ptask"
+    ],
+    "active": true
+  },
+  {
+    "name": "Prajyot  Bisen",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "General INC/SC/Ptask",
+      "INC-General"
+    ],
+    "active": true
+  },
+  {
+    "name": "DEEKSHITHA Kalluri",
+    "grade": "A4",
+    "region": "F&R ADM",
+    "skills": [
+      "AT-Night",
+      "AT/DE-Morning",
+      "CSR",
+      "DE-Night",
+      "General INC/SC/Ptask",
+      "US-General"
+    ],
+    "active": true
+  },
+  {
+    "name": "Anuhsa M",
+    "grade": "A5",
+    "region": "F&R ADM",
+    "skills": [
+      "AT/DE-Morning",
+      "General INC/SC/Ptask",
+      "US-General"
+    ],
+    "active": true
+  },
+  {
+    "name": "Sahiti Kallepalli",
+    "grade": "A4",
+    "region": "F&R ADM",
+    "skills": [
+      "AT-Night",
+      "AT/DE-Morning",
+      "CSR",
+      "DE-Night",
+      "General INC/SC/Ptask"
+    ],
+    "active": true
+  },
+  {
+    "name": "Akhil Kudikala",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "Day - On Call INC",
+      "General INC/SC/Ptask",
+      "INC-Morning",
+      "INC-Night",
+      "INC-Second",
+      "INC-Second: UK Support",
+      "Night - On Call"
+    ],
+    "active": true
+  },
+  {
+    "name": "Azeema Mohammad",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "AT-Night",
+      "DE-Night",
+      "General INC/SC/Ptask",
+      "General UK Support",
+      "UK-Morning",
+      "UK-Night",
+      "US-General",
+      "US-Morning"
+    ],
+    "active": true
+  },
+  {
+    "name": "Hari Shankar",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "AU-Afternoon",
+      "DE-Night",
+      "General INC/SC/Ptask",
+      "General UK Support",
+      "UK-Morning",
+      "UK-Night",
+      "US-General",
+      "US-Morning"
+    ],
+    "active": true
+  },
+  {
+    "name": "Akash  Mekhe",
+    "grade": "A5",
+    "region": "F&R ADM",
+    "skills": [
+      "AT-Night",
+      "AT/DE-Morning",
+      "General INC/SC/Ptask",
+      "General UK Support",
+      "US-General",
+      "US-Morning",
+      "US-Night"
+    ],
+    "active": true
+  },
+  {
+    "name": "RAVI TEJA, TALADA",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "Day - On Call INC",
+      "INC-General",
+      "INC-Morning",
+      "INC-Second",
+      "UK-Night",
+      "US-General",
+      "US-Morning",
+      "US-Night"
+    ],
+    "active": true
+  },
+  {
+    "name": "Shivam Shinde",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "AT-Night",
+      "AT/DE-Morning",
+      "AU-Afternoon",
+      "DE-Night",
+      "General INC/SC/Ptask",
+      "General UK Support",
+      "UK-Morning",
+      "US-General",
+      "US-Morning"
+    ],
+    "active": true
+  },
+  {
+    "name": "Vanshika Sachdeva",
+    "grade": "B2",
+    "region": "F&R ADM",
+    "skills": [
+      "AT-Night",
+      "DE-Night",
+      "Day - On Call INC",
+      "General INC/SC/Ptask",
+      "INC-General",
+      "INC-Night",
+      "INC-Second: UK Support"
+    ],
+    "active": true
+  },
+  {
+    "name": "Gandham Naidu",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "Day - On Call INC",
+      "INC-Morning",
+      "INC-Night",
+      "INC-Second",
+      "INC-Second: UK Support"
+    ],
+    "active": true
+  },
+  {
+    "name": "Noman faraz",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [
+      "Day - On Call INC",
+      "General INC/SC/Ptask",
+      "INC-Night",
+      "INC-Second",
+      "INC-Second: UK Support",
+      "Night - On Call"
+    ],
+    "active": true
+  },
+  {
+    "name": "Guruprasad J",
+    "grade": "A4",
+    "region": "F&R ADM",
+    "skills": [
+      "AU-Afternoon",
+      "Day - On Call INC",
+      "General UK Support",
+      "UK-Morning",
+      "UK-Night"
+    ],
+    "active": true
+  },
+  {
+    "name": "Darshan C S",
+    "grade": "A4",
+    "region": "F&R ADM",
+    "skills": [
+      "AU-Afternoon",
+      "Drona Testing",
+      "General INC/SC/Ptask",
+      "UK-Night"
+    ],
+    "active": true
+  },
+  {
+    "name": "Geetha Kotala",
+    "grade": "A4",
+    "region": "F&R ADM",
+    "skills": [
+      "AU-Afternoon",
+      "General INC/SC/Ptask",
+      "UK-Morning",
+      "UK-General",
+      "UK-Night"
+    ],
+    "active": true
+  },
+  {
+    "name": "Gowthami Nallagundla",
+    "grade": "A4",
+    "region": "F&R ADM",
+    "skills": [
+      "AU-Afternoon",
+      "General INC/SC/Ptask",
+      "UK-Morning",
+      "UK-Night",
+      "UK-General"
+    ],
+    "active": true
+  },
+  {
+    "name": "Pratap Sarvagya",
+    "grade": "A4",
+    "region": "F&R ADM",
+    "skills": [
+      "AU-Afternoon",
+      "General UK Support",
+      "UK-Morning",
+      "UK-General"
+    ],
+    "active": true
+  },
+  {
+    "name": "Sakshi Vibhute",
+    "grade": "A5",
+    "region": "F&R ADM",
+    "skills": [
+      "AT-Night",
+      "AT/DE-Morning",
+      "DE-Night",
+      "Drona Testing",
+      "General INC/SC/Ptask"
+    ],
+    "active": true
+  },
+  {
+    "name": "Rutuja Jamnekar",
+    "grade": "A5",
+    "region": "F&R ADM",
+    "skills": [
+      "AT-Night",
+      "AT/DE-Morning",
+      "DE-Night",
+      "General INC/SC/Ptask"
+    ],
+    "active": true
+  },
+  {
+    "name": "Rushabh Dixit",
+    "grade": "B2",
+    "region": "F&R ADM",
+    "skills": [
+      "General INC/SC/Ptask",
+      "US-General",
+      "US-Morning",
+      "US-Night"
+    ],
+    "active": true
+  },
+  {
+    "name": "Sai Sudha Chinta",
+    "grade": "B1",
+    "region": "F&R ADM",
+    "skills": [],
+    "active": true
+  },
+  {
+    "name": "Sachin Shelke",
+    "grade": "C2",
+    "region": "F&R ADM",
+    "skills": [
+      "General INC/SC/Ptask"
+    ],
+    "active": true
+  },
+  {
+    "name": "Akshay Baikar",
+    "grade": "B2",
+    "region": "F&R ADM",
+    "skills": [
+      "Day - On Call INC",
+      "General INC/SC/Ptask",
+      "Night - On Call"
+    ],
+    "active": true
+  },
+  {
+    "name": "Sanket Chavan",
+    "grade": "B2",
+    "region": "F&R ADM",
+    "skills": [
+      "Day - On Call INC",
+      "General INC/SC/Ptask",
+      "Night - On Call"
+    ],
+    "active": true
+  }
+]

@@ -1,0 +1,20 @@
+{
+  "INC-Morning": 1,
+  "INC-Night": 1,
+  "INC-Second": 1,
+  "INC-General": 1,
+  "US-Morning": 1,
+  "US-General": 1,
+  "US-Night": 1,
+  "UK-Morning": 1,
+  "UK-Night": 1,
+  "UK-General": 1,
+  "AT-Night": 1,
+  "DE-Night": 1,
+  "AT/DE-Morning": 1,
+  "AU-Afternoon": 1,
+  "Day - On Call INC": 1,
+  "Night - On Call": 1,
+  "General INC/SC/Ptask":1
+
+} 

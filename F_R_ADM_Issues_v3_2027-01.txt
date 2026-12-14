@@ -1,0 +1,63 @@
+Coverage gaps: 44
+2027-01-01 US-General
+2027-01-01 AT-Night
+2027-01-03 AU-Afternoon
+2027-01-03 Day - On Call INC
+2027-01-05 AT/DE-Morning
+2027-01-07 AT-Night
+2027-01-07 DE-Night
+2027-01-08 DE-Night
+2027-01-08 AT-Night
+2027-01-08 Day - On Call INC
+2027-01-09 US-General
+2027-01-10 US-General
+2027-01-11 INC-Morning
+2027-01-11 AT-Night
+2027-01-11 Day - On Call INC
+2027-01-12 UK-Morning
+2027-01-12 AT-Night
+2027-01-13 UK-Morning
+2027-01-14 Day - On Call INC
+2027-01-19 US-General
+2027-01-20 UK-Morning
+2027-01-20 UK-Night
+2027-01-20 AT-Night
+2027-01-20 Day - On Call INC
+2027-01-21 DE-Night
+2027-01-22 AU-Afternoon
+2027-01-22 DE-Night
+2027-01-22 AT-Night
+2027-01-22 Day - On Call INC
+2027-01-23 US-Morning
+2027-01-23 DE-Night
+2027-01-24 DE-Night
+2027-01-24 Day - On Call INC
+2027-01-25 US-General
+2027-01-27 US-Morning
+2027-01-27 DE-Night
+2027-01-27 US-General
+2027-01-28 AU-Afternoon
+2027-01-28 AT/DE-Morning
+2027-01-28 US-General
+2027-01-28 Day - On Call INC
+2027-01-29 INC-Morning
+2027-01-29 AU-Afternoon
+2027-01-29 UK-Night
+Weekly off exceptions: 17
+PENDING COMP OFF: Dinesh Koli: 2 day(s), carry forward
+PENDING COMP OFF: Pranav Pekam: 2 day(s), carry forward
+PENDING COMP OFF: Anuhsa M: 2 day(s), carry forward
+PENDING COMP OFF: Sahiti Kallepalli: 2 day(s), carry forward
+PENDING COMP OFF: Akhil Kudikala: 2 day(s), carry forward
+PENDING COMP OFF: Azeema Mohammad: 2 day(s), carry forward
+PENDING COMP OFF: Akash  Mekhe: 2 day(s), carry forward
+PENDING COMP OFF: Shivam Shinde: 2 day(s), carry forward
+PENDING COMP OFF: Vanshika Sachdeva: 2 day(s), carry forward
+PENDING COMP OFF: Gandham Naidu: 2 day(s), carry forward
+PENDING COMP OFF: Noman faraz: 2 day(s), carry forward
+PENDING COMP OFF: Geetha Kotala: 2 day(s), carry forward
+PENDING COMP OFF: Pratap Sarvagya: 2 day(s), carry forward
+PENDING COMP OFF: Rutuja Jamnekar: 2 day(s), carry forward
+PENDING COMP OFF: Rushabh Dixit: 2 day(s), carry forward
+PENDING COMP OFF: Sachin Shelke: 2 day(s), carry forward
+PENDING COMP OFF: Akshay Baikar: 2 day(s), carry forward

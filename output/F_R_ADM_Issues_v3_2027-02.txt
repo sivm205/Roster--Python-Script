@@ -1,0 +1,104 @@
+Coverage gaps: 82
+2027-02-02 INC-Morning
+2027-02-03 DE-Night
+2027-02-06 US-General
+2027-02-07 UK-Morning
+2027-02-08 US-Morning
+2027-02-08 UK-Morning
+2027-02-08 US-General
+2027-02-09 INC-Night
+2027-02-09 INC-Morning
+2027-02-09 UK-Night
+2027-02-09 US-General
+2027-02-09 Day - On Call INC
+2027-02-09 General INC/SC/Ptask
+2027-02-10 UK-General
+2027-02-10 INC-Night
+2027-02-10 US-Morning
+2027-02-10 UK-Night
+2027-02-10 US-General
+2027-02-10 AT-Night
+2027-02-11 INC-Morning
+2027-02-11 DE-Night
+2027-02-12 Night - On Call
+2027-02-12 INC-Night
+2027-02-12 INC-Morning
+2027-02-12 INC-General
+2027-02-12 US-Morning
+2027-02-12 UK-Morning
+2027-02-12 Day - On Call INC
+2027-02-14 US-General
+2027-02-14 Day - On Call INC
+2027-02-15 INC-General
+2027-02-15 INC-Night
+2027-02-15 AT-Night
+2027-02-15 Day - On Call INC
+2027-02-16 AU-Afternoon
+2027-02-16 UK-Night
+2027-02-16 US-General
+2027-02-16 AT-Night
+2027-02-16 DE-Night
+2027-02-16 Day - On Call INC
+2027-02-17 UK-General
+2027-02-17 UK-Night
+2027-02-17 AU-Afternoon
+2027-02-17 DE-Night
+2027-02-17 Day - On Call INC
+2027-02-18 INC-General
+2027-02-18 INC-Night
+2027-02-18 US-Morning
+2027-02-19 INC-Morning
+2027-02-19 UK-Night
+2027-02-19 AT-Night
+2027-02-19 US-General
+2027-02-19 Day - On Call INC
+2027-02-20 INC-Morning
+2027-02-20 DE-Night
+2027-02-21 INC-Morning
+2027-02-22 INC-Morning
+2027-02-22 UK-Morning
+2027-02-22 DE-Night
+2027-02-22 US-General
+2027-02-22 Day - On Call INC
+2027-02-23 INC-Night
+2027-02-23 INC-Morning
+2027-02-23 UK-Night
+2027-02-23 UK-Morning
+2027-02-23 US-Morning
+2027-02-23 AT-Night
+2027-02-23 DE-Night
+2027-02-23 Day - On Call INC
+2027-02-24 INC-General
+2027-02-24 INC-Night
+2027-02-24 US-General
+2027-02-24 DE-Night
+2027-02-24 Day - On Call INC
+2027-02-25 INC-Night
+2027-02-26 AT/DE-Morning
+2027-02-26 AU-Afternoon
+2027-02-26 US-Morning
+2027-02-26 AT-Night
+2027-02-26 US-General
+2027-02-26 DE-Night
+2027-02-27 US-Morning
+Weekly off exceptions: 20
+PENDING COMP OFF: Dinesh Koli: 2 day(s), carry forward
+PENDING COMP OFF: Tejas Bandawane: 2 day(s), carry forward
+PENDING COMP OFF: Pranav Pekam: 2 day(s), carry forward
+PENDING COMP OFF: Akash Vanade: 2 day(s), carry forward
+PENDING COMP OFF: Prajyot  Bisen: 2 day(s), carry forward
+PENDING COMP OFF: DEEKSHITHA Kalluri: 2 day(s), carry forward
+PENDING COMP OFF: Anuhsa M: 2 day(s), carry forward
+PENDING COMP OFF: Sahiti Kallepalli: 2 day(s), carry forward
+PENDING COMP OFF: Akhil Kudikala: 2 day(s), carry forward
+PENDING COMP OFF: Hari Shankar: 2 day(s), carry forward
+PENDING COMP OFF: Akash  Mekhe: 2 day(s), carry forward
+PENDING COMP OFF: Vanshika Sachdeva: 2 day(s), carry forward
+PENDING COMP OFF: Gandham Naidu: 2 day(s), carry forward
+PENDING COMP OFF: Noman faraz: 2 day(s), carry forward
+PENDING COMP OFF: Geetha Kotala: 2 day(s), carry forward
+PENDING COMP OFF: Gowthami Nallagundla: 2 day(s), carry forward
+PENDING COMP OFF: Pratap Sarvagya: 2 day(s), carry forward
+PENDING COMP OFF: Rushabh Dixit: 2 day(s), carry forward
+PENDING COMP OFF: Sachin Shelke: 2 day(s), carry forward
+PENDING COMP OFF: Sanket Chavan: 2 day(s), carry forward
